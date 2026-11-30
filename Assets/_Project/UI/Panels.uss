@@ -1,0 +1,902 @@
+/* ---------- Слои ---------- */
+
+.layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.fade {
+    transition-duration: 0.28s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.fade--out {
+    opacity: 0;
+}
+
+.slide--out {
+    opacity: 0;
+    translate: -28px 0;
+}
+
+.rise--out {
+    opacity: 0;
+    translate: 0 18px;
+}
+
+.gone {
+    display: none;
+}
+
+/* ---------- Боковая панель (партия, оформление, настройки) ---------- */
+
+.sheet {
+    position: absolute;
+    left: 48px;
+    top: 48px;
+    bottom: 48px;
+    width: 640px;
+    padding: 34px 40px 30px 40px;
+    border-radius: 24px;
+    background-color: rgb(12, 10, 15);
+    border-width: 1px;
+    border-color: var(--accent-edge);
+    overflow: hidden;
+}
+
+.sheet-wide {
+    width: 760px;
+}
+
+/* Окно в цвет своей карточки (класс tone-* на окне): свечение в углу, полоса сверху, значок в шапке. */
+.sheet-glow {
+    position: absolute;
+    right: -330px;
+    top: -360px;
+    width: 820px;
+    height: 820px;
+    background-image: url("project://database/Assets/_Project/UI/Art/Glow.png");
+    -unity-background-image-tint-color: var(--accent);
+    opacity: 0.2;
+}
+
+.sheet-bar {
+    position: absolute;
+    left: 40px;
+    top: 0;
+    width: 120px;
+    height: 3px;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: var(--accent);
+    transition-duration: 0.6s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.sheet.slide--out > .sheet-bar {
+    width: 0;
+}
+
+.sheet-icon {
+    width: 52px;
+    height: 52px;
+    margin-right: 16px;
+    border-radius: 16px;
+    background-color: var(--accent-soft);
+    border-width: 1px;
+    border-color: var(--accent-line);
+    align-items: center;
+    justify-content: center;
+}
+
+.sheet-icon > LineIcon {
+    width: 26px;
+    height: 26px;
+    color: var(--accent);
+}
+
+.sheet-head {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.round-button {
+    width: 44px;
+    height: 44px;
+    border-radius: 22px;
+    margin: 0 18px 0 0;
+    padding: 0;
+    background-color: rgba(255, 255, 255, 0.017);
+    border-width: 1px;
+    border-color: var(--line);
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.18s;
+}
+
+.round-button:hover {
+    border-color: var(--accent-line);
+    background-color: var(--accent-soft);
+}
+
+.round-button > LineIcon {
+    width: 20px;
+    height: 20px;
+    color: var(--text);
+}
+
+.round-button:hover > LineIcon {
+    color: var(--accent);
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+}
+
+.sheet-title {
+    font-size: 34px;
+    margin-top: 2px;
+}
+
+.sheet-body {
+    flex-grow: 1;
+    margin-top: 10px;
+}
+
+.sheet-foot {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 22px;
+    border-top-width: 1px;
+    border-color: var(--line);
+}
+
+.summary {
+    font-size: 14px;
+    color: var(--muted);
+    flex-shrink: 1;
+    white-space: normal;
+    margin-right: 20px;
+}
+
+/* ---------- Прокрутка ---------- */
+
+.scroll {
+    flex-grow: 1;
+}
+
+/* Без стандартной темы ScrollView сжимает содержимое до высоты окна: содержимое не сжимается, окно обрезает. */
+.scroll .unity-scroll-view__content-viewport {
+    flex-grow: 1;
+    flex-shrink: 1;
+    overflow: hidden;
+}
+
+.scroll .unity-scroll-view__content-container {
+    flex-shrink: 0;
+}
+
+.scroll .unity-scroll-view__content-container > * {
+    flex-shrink: 0;
+}
+
+.section,
+.row,
+.tiles,
+.stats {
+    flex-shrink: 0;
+}
+
+.scroll .unity-scroller--vertical {
+    width: 6px;
+}
+
+.scroll .unity-scroller--vertical .unity-base-slider__tracker {
+    background-color: rgba(255, 255, 255, 0.013);
+    border-width: 0;
+    border-radius: 3px;
+}
+
+.scroll .unity-scroller--vertical .unity-base-slider__dragger {
+    background-color: var(--accent-soft);
+    border-width: 0;
+    border-radius: 3px;
+}
+
+.scroll .unity-scroller--vertical .unity-repeat-button {
+    display: none;
+}
+
+.scroll .unity-scroller--vertical .unity-base-slider--vertical {
+    margin: 0;
+}
+
+/* ---------- Разделы и строки ---------- */
+
+.section {
+    margin-top: 26px;
+}
+
+.section-title {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.section-note {
+    font-size: 13px;
+    color: var(--faint);
+    margin-top: 10px;
+    white-space: normal;
+}
+
+.row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 58px;
+    padding: 8px 0;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+}
+
+.row-label {
+    font-size: 16px;
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.row-hint {
+    font-size: 13px;
+    color: var(--faint);
+    margin-top: 2px;
+    white-space: normal;
+}
+
+.row-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-right: 16px;
+}
+
+/* ---------- Переключатели-чипсы ---------- */
+
+.chips {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.chip {
+    flex-shrink: 0;
+    white-space: nowrap;
+    margin: 0 8px 8px 0;
+    padding: 11px 16px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.013);
+    border-width: 1px;
+    border-color: var(--line);
+    color: var(--muted);
+    font-size: 15px;
+    transition-duration: 0.18s;
+}
+
+.chip:hover {
+    border-color: var(--line-strong);
+    color: var(--text);
+}
+
+.chip--on {
+    background-color: var(--accent-soft);
+    border-color: var(--accent-line);
+    color: var(--text);
+}
+
+.chip--on:hover {
+    border-color: var(--accent);
+}
+
+.chips-compact > .chip {
+    padding: 8px 13px;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* ---------- Тумблер ---------- */
+
+.switch {
+    width: 50px;
+    height: 28px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.033);
+    border-width: 1px;
+    border-color: var(--line);
+    transition-duration: 0.2s;
+}
+
+.switch-knob {
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: var(--muted);
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.switch--on {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.switch--on > .switch-knob {
+    translate: 22px 0;
+    background-color: #1a0f08;
+}
+
+/* ---------- Ползунок ---------- */
+
+.slider {
+    flex-direction: row;
+    align-items: center;
+}
+
+.slider-track {
+    width: 220px;
+    height: 24px;
+    justify-content: center;
+}
+
+.slider-rail {
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.slider-fill {
+    position: absolute;
+    left: 0;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--accent);
+}
+
+.slider-knob {
+    position: absolute;
+    top: 3px;
+    width: 18px;
+    height: 18px;
+    margin-left: -9px;
+    border-radius: 9px;
+    background-color: var(--text);
+    border-width: 3px;
+    border-color: var(--accent);
+}
+
+.slider-value {
+    width: 52px;
+    margin-left: 14px;
+    font-size: 14px;
+    color: var(--muted);
+    -unity-text-align: middle-right;
+}
+
+/* ---------- Выбор из списка стрелками ---------- */
+
+.stepper {
+    flex-direction: row;
+    align-items: center;
+}
+
+.stepper-value {
+    min-width: 150px;
+    font-size: 15px;
+    -unity-text-align: middle-center;
+}
+
+.stepper > .round-button {
+    width: 34px;
+    height: 34px;
+    border-radius: 17px;
+    margin: 0;
+}
+
+.stepper > .round-button > LineIcon {
+    width: 16px;
+    height: 16px;
+}
+
+/* ---------- Клавиши ---------- */
+
+.keycap {
+    min-width: 40px;
+    height: 34px;
+    margin: 0;
+    padding: 0 12px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.023);
+    border-width: 1px 1px 3px 1px;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    font-size: 14px;
+    -unity-text-align: middle-center;
+    transition-duration: 0.18s;
+}
+
+.keycap-button:hover {
+    border-color: var(--accent-line);
+}
+
+.keycap--listening {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.keycap-fixed {
+    color: var(--muted);
+    background-color: rgba(255, 255, 255, 0.01);
+}
+
+/* ---------- Кнопки ---------- */
+
+.btn {
+    margin: 0;
+    padding: 16px 30px;
+    border-radius: 14px;
+    border-width: 0;
+    background-color: var(--accent);
+    color: #1c1009;
+    font-size: 17px;
+    transition-duration: 0.18s;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+    scale: 1.02 1.02;
+}
+
+.btn-ghost {
+    background-color: rgba(255, 255, 255, 0.013);
+    border-width: 1px;
+    border-color: var(--line-strong);
+    color: var(--text);
+}
+
+.btn-ghost:hover {
+    background-color: rgba(255, 255, 255, 0.027);
+    border-color: var(--accent-line);
+}
+
+.btn-danger {
+    background-color: rgba(255, 77, 77, 0.12);
+    border-width: 1px;
+    border-color: rgba(255, 77, 77, 0.5);
+    color: #ff8a8a;
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+.btn-danger:hover {
+    background-color: rgba(255, 77, 77, 0.2);
+}
+
+.btn-small {
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+/* ---------- Вкладки ---------- */
+
+.tabs {
+    flex-direction: row;
+    margin-top: 18px;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+}
+
+.tab {
+    margin: 0 26px 0 0;
+    padding: 10px 0 12px 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0 0 2px 0;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+    color: var(--muted);
+    font-size: 15px;
+    transition-duration: 0.18s;
+}
+
+.tab:hover {
+    color: var(--text);
+}
+
+.tab--on {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* ---------- Плитки оформления ---------- */
+
+.tiles {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.tile {
+    width: 172px;
+    margin: 0 12px 12px 0;
+    padding: 10px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.01);
+    border-width: 1px;
+    border-color: var(--line);
+    transition-duration: 0.18s;
+}
+
+.tile:hover {
+    border-color: var(--accent-line);
+    background-color: rgba(255, 255, 255, 0.025);
+}
+
+.tile--on {
+    border-color: var(--accent);
+    background-color: var(--accent-soft);
+}
+
+.swatch {
+    height: 92px;
+    border-radius: 10px;
+    background-color: #222;
+    -unity-background-scale-mode: scale-and-crop;
+    overflow: hidden;
+}
+
+.swatch-balls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: #17130f;
+}
+
+.swatch-ball {
+    width: 46px;
+    height: 46px;
+    margin: 0 -4px;
+    border-radius: 23px;
+    -unity-background-scale-mode: scale-and-crop;
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Залы: строка во всю ширину — снимок зала 16:9 слева, название и описание справа. */
+.tile-hall {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 0;
+    padding: 10px;
+}
+
+.tile-hall > .swatch {
+    width: 272px;
+    height: 153px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.tile-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 22px;
+}
+
+.tile-hall .tile-name {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+.tile-note {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--muted);
+    white-space: normal;
+}
+
+.tile-hall:hover > .swatch {
+    -unity-background-image-tint-color: rgb(255, 245, 235);
+}
+
+.tile-name {
+    margin-top: 10px;
+    font-size: 15px;
+    -unity-text-align: upper-left;
+}
+
+.tile-check {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    width: 26px;
+    height: 26px;
+    border-radius: 13px;
+    background-color: var(--accent);
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition-duration: 0.18s;
+}
+
+.tile--on > .tile-check {
+    opacity: 1;
+}
+
+.tile-check > LineIcon {
+    width: 16px;
+    height: 16px;
+    color: #1c1009;
+}
+
+/* ---------- Поле ввода ---------- */
+
+.field {
+    width: 280px;
+    margin: 0;
+}
+
+.field > .unity-text-field__input,
+.field .unity-base-text-field__input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.017);
+    border-width: 1px;
+    border-color: var(--line-strong);
+    color: var(--text);
+    font-size: 16px;
+    -unity-font-definition: url("project://database/Assets/_Project/UI/Fonts/Onest-Regular.asset");
+}
+
+.field:focus > .unity-text-field__input,
+.field:focus .unity-base-text-field__input {
+    border-color: var(--accent);
+}
+
+/* ---------- Статистика ---------- */
+
+.stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.stat {
+    width: 170px;
+    margin: 0 12px 12px 0;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.01);
+    border-width: 1px;
+    border-color: var(--line);
+}
+
+.stat-value {
+    font-size: 30px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+    white-space: normal;
+}
+
+/* ---------- Диалоги (пауза, итоги, выход) ---------- */
+
+.dim {
+    background-color: rgba(6, 5, 8, 0.62);
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog {
+    width: 520px;
+    padding: 36px 40px;
+    border-radius: 24px;
+    background-color: rgb(14, 12, 17);
+    border-width: 1px;
+    border-color: var(--line);
+}
+
+.dialog-wide {
+    width: 720px;
+}
+
+.dialog-title {
+    font-size: 30px;
+    margin-top: 4px;
+}
+
+.dialog-text {
+    font-size: 16px;
+    color: var(--muted);
+    margin-top: 10px;
+    white-space: normal;
+}
+
+.dialog-buttons {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 28px;
+}
+
+.dialog-buttons > .btn {
+    margin-left: 12px;
+}
+
+.menu-list > .menu-item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 10px 0;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.013);
+    border-width: 1px;
+    border-color: var(--line);
+    font-size: 17px;
+    color: var(--text);
+    transition-duration: 0.18s;
+}
+
+.menu-list > .menu-item:hover {
+    border-color: var(--accent-line);
+    background-color: var(--accent-soft);
+}
+
+.menu-item > LineIcon {
+    width: 18px;
+    height: 18px;
+    color: var(--muted);
+}
+
+.menu-item:hover > LineIcon {
+    color: var(--accent);
+}
+
+/* ---------- Итоги матча ---------- */
+
+.verdict {
+    font-size: 64px;
+    -unity-text-align: upper-left;
+}
+
+.verdict-win {
+    color: var(--accent);
+}
+
+.verdict-loss {
+    color: var(--muted);
+}
+
+.score-line {
+    font-size: 18px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.table-head {
+    flex-direction: row;
+    margin-top: 26px;
+    padding-bottom: 10px;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+}
+
+.table-row {
+    flex-direction: row;
+    padding: 11px 0;
+    border-bottom-width: 1px;
+    border-color: var(--line);
+}
+
+.cell-name {
+    flex-grow: 1;
+    font-size: 15px;
+    color: var(--muted);
+}
+
+.cell {
+    width: 150px;
+    font-size: 16px;
+    -unity-text-align: middle-right;
+}
+
+.cell-head {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+/* ---------- Игра по сети: ожидание в комнате ---------- */
+
+.lobby {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 6px 30px 6px;
+}
+
+.lobby-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+}
+
+.lobby-code-row {
+    flex-direction: row;
+    align-items: center;
+    margin: 10px 0 6px 0;
+}
+
+.lobby-code {
+    font-size: 64px;
+    letter-spacing: 8px;
+    color: var(--text);
+    margin-right: 22px;
+}
+
+.lobby-note {
+    font-size: 14px;
+    color: var(--muted);
+    white-space: normal;
+}
+
+.lobby-status {
+    font-size: 17px;
+    margin-top: 28px;
+    white-space: normal;
+}
+
+.lobby-pulse {
+    flex-direction: row;
+    margin-top: 14px;
+}
+
+.lobby-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    margin-right: 8px;
+    background-color: var(--accent-soft);
+    transition-duration: 0.25s;
+}
+
+.lobby-dot--on {
+    background-color: var(--accent);
+    scale: 1.3 1.3;
+}
+
+.lobby-cancel {
+    margin-top: 34px;
+}
+
+.code-field > .unity-text-field__input,
+.code-field .unity-base-text-field__input {
+    font-size: 22px;
+    letter-spacing: 4px;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url("project://database/Assets/_Project/UI/Fonts/RussoOne-Regular.asset");
+}
+
+.net-error {
+    color: #ff7a7a;
+}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bde9cfac24a4ea647afced78a854e94a, type: 3}
+  m_Name: PoolBlack
+  m_EditorClassIdentifier: Billiards.Game::LocalBarsPool.Game.BallSet
+  Title: Black
+  Balls:
+  - {fileID: 2800000, guid: e922b18fe38b91b48902cfaa9bed94a5, type: 3}
+  - {fileID: 2800000, guid: de0328790b6300545abada613a8fd4bc, type: 3}
+  - {fileID: 2800000, guid: 9e12d06fb9c4fc04bbf45faf1ce2a663, type: 3}
+  - {fileID: 2800000, guid: 79c5571aef175ce429305cfb8482e48e, type: 3}
+  - {fileID: 2800000, guid: 7986f22573a5d9b4da6e41766fe60a7e, type: 3}
+  - {fileID: 2800000, guid: a11ef8b8ff734084c9d0be61afc95059, type: 3}
+  - {fileID: 2800000, guid: db7848ebea1926f46a70da154007d565, type: 3}
+  - {fileID: 2800000, guid: 324a155cb9f5e4c4cbbbe8fbc0b54926, type: 3}
+  - {fileID: 2800000, guid: bc7b6fb4bcf7f3e4fa08f1e72c45f1e5, type: 3}
+  - {fileID: 2800000, guid: 4956c2b8bcd7a00439376c87e69b8c11, type: 3}
+  - {fileID: 2800000, guid: f23eb15f3388e0e42aa9b0a225a3474c, type: 3}
+  - {fileID: 2800000, guid: 2d84d979fcb090e4b95244e6f6b1afd2, type: 3}
+  - {fileID: 2800000, guid: c7d4678e2daff7248bd52ff21ea799e5, type: 3}
+  - {fileID: 2800000, guid: 32b4d2737a645b6498acffa9c17dfdf9, type: 3}
+  - {fileID: 2800000, guid: cd9695be0127b5744be5b9d71732df3e, type: 3}
+  - {fileID: 2800000, guid: c9def40788489c14aa217a7c020dd414, type: 3}

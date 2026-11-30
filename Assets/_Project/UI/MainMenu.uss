@@ -1,0 +1,321 @@
+.scrim {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 44px 72px 0 64px;
+}
+
+.logo {
+    width: 440px;
+    height: 260px;
+    margin-left: -28px;
+    background-image: url("project://database/Assets/_Project/UI/Art/Logo.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.profile {
+    flex-direction: row;
+    align-items: center;
+    margin: 18px 0 0 0;
+    padding: 10px 12px 10px 10px;
+    border-radius: 44px;
+    background-color: rgb(16, 13, 19);
+    border-width: 1px;
+    border-color: var(--line-strong);
+    transition-duration: 0.25s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.profile:hover {
+    border-color: var(--accent-line);
+    background-color: rgb(22, 17, 25);
+}
+
+/* Аватар: кольцо доли побед, внутри круг с первой буквой имени. */
+.avatar {
+    width: 64px;
+    height: 64px;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-ring {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    color: var(--accent);
+}
+
+.avatar-initial {
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    font-size: 21px;
+    -unity-text-align: middle-center;
+    transition-duration: 0.25s;
+}
+
+.profile:hover .avatar-initial {
+    background-color: var(--accent);
+    color: #1c1009;
+}
+
+.profile-text {
+    margin: 0 22px 0 16px;
+}
+
+.profile-rank {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--accent);
+}
+
+.profile-name {
+    font-size: 20px;
+    margin-top: 1px;
+}
+
+.profile-stats {
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+.profile-go {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border-width: 1px;
+    border-color: var(--line-strong);
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.25s;
+}
+
+.profile:hover .profile-go {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.profile-arrow {
+    width: 18px;
+    height: 18px;
+    color: var(--text);
+    transition-duration: 0.25s;
+}
+
+.profile:hover .profile-arrow {
+    color: #1c1009;
+}
+
+.cards {
+    position: absolute;
+    left: 72px;
+    right: 72px;
+    bottom: 84px;
+    flex-direction: row;
+}
+
+.card {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 292px;
+    margin: 0 20px 0 0;
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.card-last {
+    margin-right: 0;
+}
+
+.card-face {
+    flex-grow: 1;
+    padding: 28px 28px 26px 28px;
+    border-radius: 24px;
+    background-color: rgb(16, 13, 19);
+    border-width: 1px;
+    border-color: var(--line-strong);
+    overflow: hidden;
+    transition-duration: 0.28s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.card:hover > .card-face {
+    translate: 0 -10px;
+    border-color: var(--accent-line);
+    background-color: rgb(22, 17, 25);
+}
+
+.card:active > .card-face {
+    translate: 0 -5px;
+    scale: 0.985 0.985;
+}
+
+/* Свечение в правом верхнем углу: радиальное пятно цвета карточки. */
+.card-glow {
+    position: absolute;
+    right: -150px;
+    top: -170px;
+    width: 420px;
+    height: 420px;
+    background-image: url("project://database/Assets/_Project/UI/Art/Glow.png");
+    -unity-background-image-tint-color: var(--accent);
+    opacity: 0.1;
+    transition-duration: 0.35s;
+}
+
+.card:hover .card-glow {
+    opacity: 0.26;
+    scale: 1.12 1.12;
+}
+
+/* Крупная иконка-водяной знак справа, на уровне шапки — подальше от текста. */
+.card-mark {
+    position: absolute;
+    right: -26px;
+    top: 52px;
+    width: 150px;
+    height: 150px;
+    color: var(--accent);
+    opacity: 0.06;
+    rotate: -12deg;
+    transition-duration: 0.45s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.card:hover .card-mark {
+    opacity: 0.13;
+    rotate: -4deg;
+    scale: 1.08 1.08;
+}
+
+/* Полоса сверху: короткая, при наведении — во всю ширину. */
+.card-bar {
+    position: absolute;
+    left: 28px;
+    top: 0;
+    width: 36px;
+    height: 3px;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: var(--accent);
+    transition-duration: 0.4s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.card:hover .card-bar {
+    width: 88%;
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background-color: var(--accent-soft);
+    border-width: 1px;
+    border-color: var(--accent-line);
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.28s;
+}
+
+.card:hover .card-icon {
+    background-color: var(--accent);
+    rotate: -6deg;
+}
+
+.card-glyph {
+    width: 30px;
+    height: 30px;
+    color: var(--accent);
+    transition-duration: 0.28s;
+}
+
+.card:hover .card-glyph {
+    color: #140d10;
+}
+
+.card-spacer {
+    flex-grow: 1;
+}
+
+.card-bottom {
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.card-copy {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-right: 16px;
+}
+
+.card-title {
+    font-size: 30px;
+    -unity-text-align: upper-left;
+    white-space: normal;
+}
+
+.card-text {
+    margin-top: 8px;
+    font-size: 15px;
+    -unity-text-align: upper-left;
+    white-space: normal;
+}
+
+.card-go {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 24px;
+    border-width: 1px;
+    border-color: var(--line-strong);
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.28s;
+}
+
+.card:hover .card-go {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    translate: 4px 0;
+}
+
+.card-arrow {
+    width: 20px;
+    height: 20px;
+    color: var(--text);
+    transition-duration: 0.28s;
+}
+
+.card:hover .card-arrow {
+    color: #140d10;
+}
+
+.footer {
+    position: absolute;
+    left: 72px;
+    right: 72px;
+    bottom: 32px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer-text {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+}

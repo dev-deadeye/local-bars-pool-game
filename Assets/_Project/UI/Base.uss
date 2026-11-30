@@ -1,0 +1,92 @@
+:root {
+    --bg: #0b0a0d;
+    --panel: rgba(17, 14, 20, 0.9);
+    --panel-hover: rgba(30, 22, 30, 0.9);
+    --line: rgba(255, 255, 255, 0.045);
+    --line-strong: rgba(255, 255, 255, 0.085);
+    --text: #f4ede4;
+    --muted: #9b928b;
+    --faint: #5f5852;
+    --accent: #ff8a3d;
+    --accent-soft: rgba(255, 138, 61, 0.12);
+    --accent-line: rgba(255, 138, 61, 0.6);
+    --accent-hover: #ffa060;
+    --accent-edge: rgba(255, 255, 255, 0.045);
+    --pink: #ff4d94;
+    --radius: 20px;
+    --radius-sm: 12px;
+}
+
+/* Тона разделов: карточка меню и её окно одного цвета. Переменные наследуются всем вложенным элементам. */
+.tone-bot {
+    --accent: #ff8a3d;
+    --accent-soft: rgba(255, 138, 61, 0.14);
+    --accent-line: rgba(255, 138, 61, 0.65);
+    --accent-hover: #ffa060;
+    --accent-edge: rgba(255, 138, 61, 0.22);
+}
+
+.tone-practice {
+    --accent: #3ddbd0;
+    --accent-soft: rgba(61, 219, 208, 0.13);
+    --accent-line: rgba(61, 219, 208, 0.65);
+    --accent-hover: #74e8e0;
+    --accent-edge: rgba(61, 219, 208, 0.22);
+}
+
+.tone-online {
+    --accent: #45a8ff;
+    --accent-soft: rgba(69, 168, 255, 0.13);
+    --accent-line: rgba(69, 168, 255, 0.65);
+    --accent-hover: #7cc2ff;
+    --accent-edge: rgba(69, 168, 255, 0.22);
+}
+
+.tone-looks {
+    --accent: #ff4d94;
+    --accent-soft: rgba(255, 77, 148, 0.13);
+    --accent-line: rgba(255, 77, 148, 0.65);
+    --accent-hover: #ff7aae;
+    --accent-edge: rgba(255, 77, 148, 0.22);
+}
+
+.tone-settings {
+    --accent: #a98bff;
+    --accent-soft: rgba(169, 139, 255, 0.13);
+    --accent-line: rgba(169, 139, 255, 0.65);
+    --accent-hover: #c2adff;
+    --accent-edge: rgba(169, 139, 255, 0.24);
+}
+
+/* Корень UIDocument сам по себе нулевой высоты: растягиваем на весь экран. */
+.unity-ui-document__root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    color: var(--text);
+    font-size: 16px;
+    -unity-font-definition: url("project://database/Assets/_Project/UI/Fonts/Onest-Regular.asset");
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* Шрифты: Onest — текст, Russo One — заголовки (класс display), Onest SemiBold — акценты (strong). */
+.strong {
+    -unity-font-definition: url("project://database/Assets/_Project/UI/Fonts/Onest-SemiBold.asset");
+}
+
+.display {
+    -unity-font-definition: url("project://database/Assets/_Project/UI/Fonts/RussoOne-Regular.asset");
+}

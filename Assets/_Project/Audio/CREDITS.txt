@@ -1,0 +1,12 @@
+Звуки — записи с freesound.org под лицензией CC0 1.0 (общественное достояние), предпросмотры HQ.
+Нарезка, петли и громкость — агентский скрипт (см. Obsidian «Звук»).
+
+Ball_00–13   — 245397 Cymeon «Billiard Ball percussive hits» (удары 10,17–31,20 с)
+Cue_00–07    — 675330 craigsmith «S02-22 Billiards cue stick hits ball»
+Cushion_00   — 42364 mccarthy «pool-ball-bounce-off-rail»
+Hall_Bar     — 729330 HECKFRICKER «Spacious Bar Ambience With Music, Medium Crowd 02»
+Hall_Arena   — 635492 kyles «crowd int large dense arena stadium hall» (с 10 с, 42 с)
+Hall_Loft    — 442640 Liljendal «Light City Sounds at Night»
+Applause     — 391326 ojosdedurazno «Light Applause» (первые 6 с)
+
+Синтез кодом (SoundSynth): падение в лузу, подскок на сукне, звуки интерфейса.

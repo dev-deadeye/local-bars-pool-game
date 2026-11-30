@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bde9cfac24a4ea647afced78a854e94a, type: 3}
+  m_Name: Pyramid
+  m_EditorClassIdentifier: Billiards.Game::LocalBarsPool.Game.BallSet
+  Title: "\u041A\u043B\u0430\u0441\u0441\u0438\u043A\u0430"
+  Balls:
+  - {fileID: 2800000, guid: a767aa2da5727c64e89d1fb73b683cf1, type: 3}
+  - {fileID: 2800000, guid: a86125fdba2db49448b19e7c3f1b43b6, type: 3}
+  - {fileID: 2800000, guid: 8500087d8742cb84fa24f407b896718f, type: 3}
+  - {fileID: 2800000, guid: b1ea9ed97d1fde244be9f6b8d2aa74ce, type: 3}
+  - {fileID: 2800000, guid: 877ef3f588e96e346915d9623e48b2c8, type: 3}
+  - {fileID: 2800000, guid: c154a5b326981ba44b0a61dfeeba1e18, type: 3}
+  - {fileID: 2800000, guid: 8884432fc8472cc4a8a9aff41d163553, type: 3}
+  - {fileID: 2800000, guid: d976587ca00f42043bea559a549d26f8, type: 3}
+  - {fileID: 2800000, guid: 2cd01b81259e3f7458bec6c893199b50, type: 3}
+  - {fileID: 2800000, guid: 7879603b75be28c4cbc2f80c22085f4b, type: 3}
+  - {fileID: 2800000, guid: d138050e23b9b1844b416cca5b83e74d, type: 3}
+  - {fileID: 2800000, guid: a96e368205cad1345a0efb98e1ca67df, type: 3}
+  - {fileID: 2800000, guid: acec9cacfb1c70541b6456335b528b49, type: 3}
+  - {fileID: 2800000, guid: 0f17f055210875943b90c97190d97d21, type: 3}
+  - {fileID: 2800000, guid: 19a1d8cb4a3a2b449a19197683b4dd83, type: 3}
+  - {fileID: 2800000, guid: e83c0b4f9d4266349a43e38190a57c37, type: 3}

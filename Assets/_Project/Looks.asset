@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 168aacda79afe034da49c093a28814e5, type: 3}
+  m_Name: Looks
+  m_EditorClassIdentifier: Billiards.Game::LocalBarsPool.Game.Looks
+  Cloths:
+  - Title: "\u0421\u0438\u043D\u0435\u0435"
+    Material: {fileID: 2100000, guid: 433a74e029aaa6945b63abe47a517ad3, type: 2}
+  - Title: "\u0417\u0435\u043B\u0451\u043D\u043E\u0435"
+    Material: {fileID: 2100000, guid: 96520d3e5f0f74641ad09cc43a585d03, type: 2}
+  - Title: "\u0411\u0435\u0436\u0435\u0432\u043E\u0435"
+    Material: {fileID: 2100000, guid: 0dbd7c35fa1aad040a15715022ff446e, type: 2}
+  - Title: "\u0411\u0438\u0440\u044E\u0437\u043E\u0432\u043E\u0435"
+    Material: {fileID: 2100000, guid: 1a4f42efb03d0c8489950d384df56945, type: 2}
+  Finishes:
+  - Title: "\u041E\u0440\u0435\u0445"
+    Wood: {fileID: 2100000, guid: fef0669f959e7ed488dbcc0ae402aa36, type: 2}
+    Metal: {fileID: 2100000, guid: 4841433403a7df74bb76624b0ab08514, type: 2}
+  - Title: "\u0421\u0430\u043F\u0435\u043B\u043B\u0438"
+    Wood: {fileID: 2100000, guid: 015e31e52d93b0e40a986ad3a34b67bd, type: 2}
+    Metal: {fileID: 2100000, guid: 4841433403a7df74bb76624b0ab08514, type: 2}
+  - Title: "\u0427\u0451\u0440\u043D\u044B\u0439 \u043B\u0430\u043A"
+    Wood: {fileID: 2100000, guid: 9f1a5eaaac7415e4d9c43ef9792abc87, type: 2}
+    Metal: {fileID: 2100000, guid: b19733907bc866b4a9fee88a9541da63, type: 2}
+  - Title: "\u0421\u0432\u0435\u0442\u043B\u044B\u0439 \u0434\u0443\u0431"
+    Wood: {fileID: 2100000, guid: 3916107072b76de4f98ae790329de93a, type: 2}
+    Metal: {fileID: 2100000, guid: ef320d951cd93f94899dd519abfb89a9, type: 2}
+  - Title: "\u0420\u0443\u0441\u0442\u0438\u043A"
+    Wood: {fileID: 2100000, guid: 5844ab74ce7335a458a9943b9846365e, type: 2}
+    Metal: {fileID: 2100000, guid: ef320d951cd93f94899dd519abfb89a9, type: 2}
+  PyramidBalls:
+  - {fileID: 11400000, guid: 6c145fa213da6fa48ab0f357c81ac189, type: 2}
+  - {fileID: 11400000, guid: c1756d775658cfe428e7a063343c0d49, type: 2}
+  PoolBalls:
+  - {fileID: 11400000, guid: 3bafda61aaa495a468e853a95dccd325, type: 2}
+  - {fileID: 11400000, guid: 0fe209e5f9d6965448472e065269d9c7, type: 2}
+  - {fileID: 11400000, guid: 79c3b0bfe8aa2ba478da8b92d2922c3d, type: 2}
+  Cues:
+  - Title: "\u041A\u043B\u0430\u0441\u0441\u0438\u043A\u0430"
+    Material: {fileID: 2100000, guid: 6c23f032e2368b34c8c8bfb68cffee2b, type: 2}
+  - Title: "\u0427\u0451\u0440\u043D\u044B\u0439 \u043F\u0440\u0435\u043C\u0438\u0443\u043C"
+    Material: {fileID: 2100000, guid: 8e32539c1f2ded14aa78c8422bc0268c, type: 2}
+  - Title: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+    Material: {fileID: 2100000, guid: 0af928cc1e3d9bd469c87be51895ac96, type: 2}
+  - Title: "\u0411\u043E\u0440\u0434\u043E"
+    Material: {fileID: 2100000, guid: 92ac9e6df753ff34e9b25c558cc9ba0f, type: 2}
+  - Title: "\u041D\u043E\u0447\u043D\u043E\u0439 \u0441\u0438\u043D\u0438\u0439"
+    Material: {fileID: 2100000, guid: 3b82de6424882f240a9867bb8bd14087, type: 2}

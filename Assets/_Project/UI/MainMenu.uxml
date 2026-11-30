@@ -1,0 +1,131 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:lbp="LocalBarsPool.Game">
+    <ui:Style src="MainMenu.uss" />
+    <ui:VisualElement name="mainMenu" class="screen main-menu">
+        <lbp:Scrim class="scrim" />
+        <ui:VisualElement class="top">
+            <ui:VisualElement class="brand">
+                <ui:VisualElement name="logo" class="logo" />
+            </ui:VisualElement>
+            <ui:Button name="profile" class="profile">
+                <ui:VisualElement class="avatar" picking-mode="Ignore">
+                    <lbp:Ring name="profileRing" class="avatar-ring" />
+                    <ui:Label name="profileInitial" text="И" class="avatar-initial display" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="profile-text" picking-mode="Ignore">
+                    <ui:Label name="profileRank" class="profile-rank strong" picking-mode="Ignore" />
+                    <ui:Label name="profileName" text="Игрок" class="profile-name strong" picking-mode="Ignore" />
+                    <ui:Label name="profileStats" class="profile-stats muted" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="profile-go" picking-mode="Ignore">
+                    <lbp:LineIcon glyph="arrow" class="profile-arrow" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement class="cards">
+            <ui:Button name="openOnline" class="card tone-online">
+                <ui:VisualElement class="card-face" picking-mode="Ignore">
+                    <ui:VisualElement class="card-glow" picking-mode="Ignore" />
+                    <lbp:LineIcon glyph="online" class="card-mark" />
+                    <ui:VisualElement class="card-bar" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-icon" picking-mode="Ignore">
+                        <lbp:LineIcon glyph="online" class="card-glyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="card-spacer" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="card-copy" picking-mode="Ignore">
+                            <ui:Label name="openOnlineTitle" class="card-title display" picking-mode="Ignore" />
+                            <ui:Label name="openOnlineText" class="card-text muted" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="card-go" picking-mode="Ignore">
+                            <lbp:LineIcon glyph="arrow" class="card-arrow" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="playBot" class="card tone-bot">
+                <ui:VisualElement class="card-face" picking-mode="Ignore">
+                    <ui:VisualElement class="card-glow" picking-mode="Ignore" />
+                    <lbp:LineIcon glyph="bot" class="card-mark" />
+                    <ui:VisualElement class="card-bar" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-icon" picking-mode="Ignore">
+                        <lbp:LineIcon glyph="bot" class="card-glyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="card-spacer" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="card-copy" picking-mode="Ignore">
+                            <ui:Label name="playBotTitle" class="card-title display" picking-mode="Ignore" />
+                            <ui:Label name="playBotText" class="card-text muted" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="card-go" picking-mode="Ignore">
+                            <lbp:LineIcon glyph="arrow" class="card-arrow" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="playPractice" class="card tone-practice">
+                <ui:VisualElement class="card-face" picking-mode="Ignore">
+                    <ui:VisualElement class="card-glow" picking-mode="Ignore" />
+                    <lbp:LineIcon glyph="practice" class="card-mark" />
+                    <ui:VisualElement class="card-bar" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-icon" picking-mode="Ignore">
+                        <lbp:LineIcon glyph="practice" class="card-glyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="card-spacer" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="card-copy" picking-mode="Ignore">
+                            <ui:Label name="playPracticeTitle" class="card-title display" picking-mode="Ignore" />
+                            <ui:Label name="playPracticeText" class="card-text muted" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="card-go" picking-mode="Ignore">
+                            <lbp:LineIcon glyph="arrow" class="card-arrow" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="openLooks" class="card tone-looks">
+                <ui:VisualElement class="card-face" picking-mode="Ignore">
+                    <ui:VisualElement class="card-glow" picking-mode="Ignore" />
+                    <lbp:LineIcon glyph="looks" class="card-mark" />
+                    <ui:VisualElement class="card-bar" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-icon" picking-mode="Ignore">
+                        <lbp:LineIcon glyph="looks" class="card-glyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="card-spacer" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="card-copy" picking-mode="Ignore">
+                            <ui:Label name="openLooksTitle" class="card-title display" picking-mode="Ignore" />
+                            <ui:Label name="openLooksText" class="card-text muted" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="card-go" picking-mode="Ignore">
+                            <lbp:LineIcon glyph="arrow" class="card-arrow" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="openSettings" class="card tone-settings card-last">
+                <ui:VisualElement class="card-face" picking-mode="Ignore">
+                    <ui:VisualElement class="card-glow" picking-mode="Ignore" />
+                    <lbp:LineIcon glyph="settings" class="card-mark" />
+                    <ui:VisualElement class="card-bar" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-icon" picking-mode="Ignore">
+                        <lbp:LineIcon glyph="settings" class="card-glyph" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="card-spacer" picking-mode="Ignore" />
+                    <ui:VisualElement class="card-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="card-copy" picking-mode="Ignore">
+                            <ui:Label name="openSettingsTitle" class="card-title display" picking-mode="Ignore" />
+                            <ui:Label name="openSettingsText" class="card-text muted" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="card-go" picking-mode="Ignore">
+                            <lbp:LineIcon glyph="arrow" class="card-arrow" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement class="footer">
+            <ui:Label text="v1.1.1" class="footer-text muted" />
+            <ui:Label text="Esc — выход" class="footer-text muted" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

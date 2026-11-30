@@ -1,0 +1,14 @@
+{
+    "name": "Billiards.Bot",
+    "rootNamespace": "LocalBarsPool.Bots",
+    "references": ["Billiards.Physics", "Billiards.Rules"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

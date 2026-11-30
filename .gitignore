@@ -1,0 +1,37 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+crashlytics-buildsettings.properties
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Сборка быстрого стенда тестов физики
+/Tools/PhysicsHarness/bin/
+.vscode/
+Screenshots/
+Sounds/
+
+# Сборки игрока
+/Builds/
